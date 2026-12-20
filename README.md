@@ -2,6 +2,8 @@
 
 Userscript Tampermonkey (`v1.3.1`) qui ajoute un panneau flottant sombre sur YouTube sans `innerHTML` (compatible TrustedHTML).
 
+<img width="444" height="582" alt="image" src="https://github.com/user-attachments/assets/20d7d95f-1374-4038-a7ed-3500abed5197" />
+
 ## Fonctions
 - **Vitesse en direct (`0.1x–16x`)** : curseur, presets rapides et saisie numérique directe au clavier (entrée bloquée pendant la frappe pour éviter les raccourcis YouTube).
 - **Qualité max (`quality-pref`)** : demande la résolution la plus haute disponible via `movie_player`.
@@ -14,7 +16,7 @@ Userscript Tampermonkey (`v1.3.1`) qui ajoute un panneau flottant sombre sur You
 
 ## Installation (sans terminal)
 1. Installe **Tampermonkey**.
-2. Ouvre `yt-suite-hub.user.js` sur GitHub puis clique sur **Raw** pour l'installer.
+2. Ouvre `yt-suite.user.js` sur GitHub puis clique sur **Raw** pour l'installer.
 3. Recharge YouTube (`Ctrl + F5`) et clique sur **⚙ YT Suite** en bas à droite.
 
 ## Limites connues
